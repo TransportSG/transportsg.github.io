@@ -2538,8 +2538,9 @@ EDSData["SMRT-2026"] = {
                     renderType: "destScroll2B",
                     top: "TUAS TER via",
                     topFont: "ArialBold-8:2",
+
                     bottom: "TUAS PORT TPT HUB",
-                    bottomFont: "Calibri-7:2",
+                    bottomFont: "Arial-8:2",
                 
                     serviceNumber: "248M"
                 },
