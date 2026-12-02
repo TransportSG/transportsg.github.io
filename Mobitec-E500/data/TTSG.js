@@ -534,8 +534,8 @@ EDSData.TTSG = {
                     top: "NL323F (A22)",
                     topFont: "Mobitec-Tower9New",
 
-                    bottom: "Mobitec - 040525",
-                    bottomFont: "Mobitec-Tower6:4",
+                    bottom: "Mobitec - 301126",
+                    bottomFont: "Mobitec-Tower6:4:2",
 
                     image: "MAN-Logo37",
                 },
@@ -556,8 +556,8 @@ EDSData.TTSG = {
                     top: "NG363F (A24)",
                     topFont: "Mobitec-Tower9New",
 
-                    bottom: "Mobitec - 040525",
-                    bottomFont: "Mobitec-Tower6:4",
+                    bottom: "Mobitec - 301126",
+                    bottomFont: "Mobitec-Tower6:4:2",
 
                     image: "MAN-Logo37",
                 },
@@ -575,11 +575,11 @@ EDSData.TTSG = {
                     renderType: "destScroll",
                     serviceNumber: "",
 
-                    top: "ND323F (A25)",
+                    top: "ND323F (A95)",
                     topFont: "Mobitec-Tower9New",
 
-                    bottom: "Mobitec - 040525",
-                    bottomFont: "Mobitec-Tower6:4",
+                    bottom: "Mobitec - 301126",
+                    bottomFont: "Mobitec-Tower6:4:2",
 
                     image: "MAN-Logo37",
                 },
@@ -838,8 +838,8 @@ EDSData.TTSG = {
                     top: "ENVIRO 500",
                     topFont: "Mobitec-Enviro500 Wording",
 
-                    bottom: "Mobitec - 040525",
-                    bottomFont: "Mobitec-Tower6:4",
+                    bottom: "Mobitec - 301126",
+                    bottomFont: "Mobitec-Tower6:4:2",
                     
                     image: "NEW ADL LOGO",
                 }
@@ -3055,7 +3055,7 @@ EDSData.TTSG = {
                     top: "SMB5888H",
                     topFont: "Mobitec-Tower9New",
 
-                    bottom: "Mobitec - 040525",
+                    bottom: "Mobitec - 30 Nov 26",
                     bottomFont: "Mobitec-Tower6:4:2",
 
                     image: "MANLionIcon-33"
