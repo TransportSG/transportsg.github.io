@@ -1479,15 +1479,22 @@ EDSData.GASG = {
                 {
                     renderType: "destScroll",
                     serviceNumber: "39A",
+                    
                     top: "TERMINATING AT",
-                    bottom: "JALAN KAYU",
+                    topFont: "Mobitec-7:7",
+
+                    bottom: "JLN KAYU",
+                    bottomFont: "Mobitec-7:7",
                 },
                 {
                     renderType: "destScroll",
                     serviceNumber: "39A",
-                    top: "TERMINATING AT",
-                    bottom: "AFT PICADILLY CIRCUS/TPE",
-                    bottomFont: "Hanover-7:3"
+                    
+                    top: "AFT PICCADILLY",
+                    topFont: "Mobitec-7:7",
+
+                    bottom: "CIRCUS / TPE",
+                    bottomFont: "Mobitec-7:7",
                 },
             ],
             scrollFont: "Mobitec-7:4"
@@ -1506,7 +1513,7 @@ EDSData.GASG = {
                     renderType: "destScroll",
                     serviceNumber: "39B",
                     top: "TERMINATING AT",
-                    bottom: "PASIR RIS INT/MALL",
+                    bottom: "PASIR RIS STN EXIT B",
                 },
             ],
             scrollFont: "Mobitec-7:4"
