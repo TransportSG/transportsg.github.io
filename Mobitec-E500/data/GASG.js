@@ -780,7 +780,7 @@ EDSData.GASG = {
             scrollFont: "Mobitec-7:4"
         }
     },
-    181: { // tba
+    181: { // done
         front: {
             renderType: "standardService",
             serviceNumber: "18",
@@ -793,7 +793,7 @@ EDSData.GASG = {
                     renderType: "destScroll",
                     serviceNumber: "18",
                     top: "Bedok North Ave 4",
-                    topFont: "Mobitec-12:7"
+                    topFont: "Mobitec-7:5:2"
                 },
             ],
             scrollFont: "Mobitec-7:4"
@@ -813,6 +813,27 @@ EDSData.GASG = {
                     serviceNumber: "18",
                     top: "Tampines North",
                     topFont: "Mobitec-13:8"
+                },
+            ],
+            scrollFont: "Mobitec-7:4"
+        }
+    },
+    183: {
+        front: {
+            renderType: "standardService",
+            serviceNumber: "18A",
+            destination: {
+                text: "Tampines East MRT",
+                font: "Mobitec-7:7"
+            },
+            scrolls: [
+                {
+                    renderType: "destScroll",
+                    serviceNumber: "18A",
+                    top: " ",
+                    topFont: "Mobitec-7:4",
+                    bottom: "",
+                    bottomFont: "Mobitec-7:4",
                 },
             ],
             scrollFont: "Mobitec-7:4"

@@ -10594,7 +10594,7 @@ EDSData.SBST = {
             renderType: "standardService",
             serviceNumber: "S37",
             destination: {
-                text: "BISHAN > PROMENADE",
+                text: "PROMENADE",
                 font: "Mobitec-7:5:2"
             },
             scrolls: [
@@ -10615,7 +10615,7 @@ EDSData.SBST = {
             renderType: "standardService",
             serviceNumber: "S37",
             destination: {
-                text: "PROMENADE > BISHAN",
+                text: "BISHAN",
                 font: "Mobitec-7:5:2"
             },
             scrolls: [
@@ -10636,7 +10636,7 @@ EDSData.SBST = {
             renderType: "standardService",
             serviceNumber: "S37A",
             destination: {
-                text: "SERANGOON > PAYA LEBAR",
+                text: "PAYA LEBAR",
                 font: "Mobitec-7:5:2"
             },
             scrolls: [
@@ -10644,7 +10644,7 @@ EDSData.SBST = {
                 renderType: "destScroll",
                 serviceNumber: "S37A",
                 top: "SHUTTLE 37A",
-                topFont: "Mobitec-7:5:2",
+                topFont: "Mobitec-7:7",
                 bottom: "SERANGOON - PAYA LEBAR",
                 bottomFont: "Mobitec-7:4",
             },
@@ -10657,7 +10657,7 @@ EDSData.SBST = {
             renderType: "standardService",
             serviceNumber: "S37B",
             destination: {
-                text: "TAI SENG > BISHAN",
+                text: "BISHAN",
                 font: "Mobitec-7:5:2"
             },
             scrolls: [
@@ -10665,7 +10665,7 @@ EDSData.SBST = {
                 renderType: "destScroll",
                 serviceNumber: "S37B",
                 top: "SHUTTLE 37B",
-                topFont: "Mobitec-7:5:2",
+                topFont: "Mobitec-7:7",
                 bottom: "TAI SENG - BISHAN",
                 bottomFont: "Mobitec-7:5:2",
             },
@@ -10678,7 +10678,7 @@ EDSData.SBST = {
             renderType: "standardService",
             serviceNumber: "S37C",
             destination: {
-                text: "TAI SENG > SERANGOON",
+                text: "SERANGOON",
                 font: "Mobitec-7:5:2"
             },
             scrolls: [
@@ -10686,7 +10686,7 @@ EDSData.SBST = {
                 renderType: "destScroll",
                 serviceNumber: "S37C",
                 top: "SHUTTLE 37C",
-                topFont: "Mobitec-7:5:2",
+                topFont: "Mobitec-7:7",
                 bottom: "TAI SENG - SERANGOON",
                 bottomFont: "Mobitec-7:4",
             },
@@ -10694,31 +10694,12 @@ EDSData.SBST = {
             scrollFont: "Mobitec-6:5"
         }
     },
-    4380: {
-        front: {
-            renderType: "standardService",
-            serviceNumber: "SHUTTLE 38",
-            destination: {
-                text: "",
-                font: "Mobitec-7:5:2"
-            },
-            scrolls: [
-            {
-                renderType: "destScroll",
-                serviceNumber: "",
-                top: "SHUTTLE 38",
-                topFont: "Mobitec-16:8",
-            },
-            ],
-            scrollFont: "Mobitec-6:5"
-        }
-    },  
     4381: {
         front: {
             renderType: "standardService",
             serviceNumber: "S38",
             destination: {
-                text: "PAYA LEBAR > STADIUM",
+                text: "STADIUM",
                 font: "Mobitec-7:5:2"
             },
             scrolls: [
@@ -10726,7 +10707,7 @@ EDSData.SBST = {
                 renderType: "destScroll",
                 serviceNumber: "S38",
                 top: "SHUTTLE 38",
-                topFont: "Mobitec-7:5:2",
+                topFont: "Mobitec-7:7",
                 bottom: "PAYA LEBAR - STADIUM",
                 bottomFont: "Mobitec-7:5:2",
             },
@@ -10739,7 +10720,7 @@ EDSData.SBST = {
             renderType: "standardService",
             serviceNumber: "S38",
             destination: {
-                text: "STADIUM > PAYA LEBAR",
+                text: "PAYA LEBAR",
                 font: "Mobitec-7:5:2"
             },
             scrolls: [
@@ -10747,7 +10728,7 @@ EDSData.SBST = {
                 renderType: "destScroll",
                 serviceNumber: "S38",
                 top: "SHUTTLE 38",
-                topFont: "Mobitec-7:5:2",
+                topFont: "Mobitec-7:7",
                 bottom: "STADIUM- PAYA LEBAR",
                 bottomFont: "Mobitec-7:5:2",
             },
@@ -10768,9 +10749,9 @@ EDSData.SBST = {
                 renderType: "destScroll",
                 serviceNumber: "S41",
                 top: "DTL SHUTTLE",
-                topFont: "Mobitec-7:5:2",
-                bottom: "EXPO - MACPHERSON",
-                bottomFont: "Mobitec-7:5:2",
+                topFont: "Mobitec-7:7",
+                bottom: "EXPO-MACPHERSON",
+                bottomFont: "Mobitec-7:7",
             },
             ],
             scrollFont: "Mobitec-6:5"
@@ -10789,9 +10770,9 @@ EDSData.SBST = {
                 renderType: "destScroll",
                 serviceNumber: "S41",
                 top: "DTL SHUTTLE",
-                topFont: "Mobitec-7:5:2",
-                bottom: "MACPHERSON - EXPO",
-                bottomFont: "Mobitec-7:5:2",
+                topFont: "Mobitec-7:7",
+                bottom: "MACPHERSON-EXPO",
+                bottomFont: "Mobitec-7:7",
             },
             ],
             scrollFont: "Mobitec-6:5"
@@ -10810,9 +10791,9 @@ EDSData.SBST = {
                 renderType: "destScroll",
                 serviceNumber: "S42",
                 top: "DTL SHUTTLE",
-                topFont: "Mobitec-7:5:2",
+                topFont: "Mobitec-7:7",
                 bottom: "MACPHERSON - BUGIS",
-                bottomFont: "Mobitec-7:5:2",
+                bottomFont: "Mobitec-7:5:1",
             },
             ],
             scrollFont: "Mobitec-6:5"
@@ -10831,9 +10812,9 @@ EDSData.SBST = {
                 renderType: "destScroll",
                 serviceNumber: "S42",
                 top: "DTL SHUTTLE",
-                topFont: "Mobitec-7:5:2",
+                topFont: "Mobitec-7:7",
                 bottom: "BUGIS - MACPHERSON",
-                bottomFont: "Mobitec-7:5:2",
+                bottomFont: "Mobitec-7:5:1",
             },
             ],
             scrollFont: "Mobitec-6:5"
@@ -10852,7 +10833,7 @@ EDSData.SBST = {
             renderType: "standardService",
             serviceNumber: "S53",
             destination: {
-                text: "BAYSHORE > MARINA BAY",
+                text: "MARINA BAY",
                 font: "Mobitec-7:5:2"
             },
             scrolls: [
@@ -10860,7 +10841,7 @@ EDSData.SBST = {
                 renderType: "destScroll",
                 serviceNumber: "S53",
                 top: "SHUTTLE 53",
-                topFont: "Mobitec-7:5:2",
+                topFont: "Mobitec-7:7",
                 bottom: "BAYSHORE - MARINA BAY",
                 bottomFont: "Mobitec-7:4",
             },
@@ -10873,7 +10854,7 @@ EDSData.SBST = {
             renderType: "standardService",
             serviceNumber: "S53",
             destination: {
-                text: "MARINA BAY > BAYSHORE",
+                text: "BAYSHORE",
                 font: "Mobitec-7:5:2"
             },
             scrolls: [
@@ -10881,7 +10862,7 @@ EDSData.SBST = {
                 renderType: "destScroll",
                 serviceNumber: "S53",
                 top: "SHUTTLE 53",
-                topFont: "Mobitec-7:5:2",
+                topFont: "Mobitec-7:7",
                 bottom: "MARINA BAY - BAYSHORE",
                 bottomFont: "Mobitec-7:4",
             },
