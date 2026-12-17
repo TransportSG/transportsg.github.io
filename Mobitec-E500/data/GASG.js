@@ -916,10 +916,10 @@ EDSData.GASG = {
                 {
                     renderType: "destScroll",
                     serviceNumber: "20",
-                    top: "Changi Business ",
-                    topFont: "Mobitec-7:5:3",
+                    top: "Chanǥi Business ",
+                    topFont: "Mobitec-7:5:2",
                     bottom: "Park Central 2",
-                    bottomFont: "Mobitec-7:5:3"
+                    bottomFont: "Mobitec-7:5:2"
                 },
             ],
             scrollFont: "Mobitec-7:4"
@@ -2510,10 +2510,10 @@ EDSData.GASG = {
                 {
                     renderType: "destScroll",
                     serviceNumber: "127",
-                    top: "Tampines",
-                    topFont: "Mobitec-7:5:3",
+                    top: "TamΠines",
+                    topFont: "Mobitec-7:5:2",
                     bottom: "Industrial Ave 5",
-                    bottomFont: "Mobitec-7:5:3"
+                    bottomFont: "Mobitec-7:5:2"
                 },
             ],
             scrollFont: "Mobitec-7:4"
