@@ -3478,17 +3478,17 @@ EDSData.GASG = {
             renderType: "standardService",
             serviceNumber: "666",
             destination: {
-                text: "Temasek Blvd",
+                text: "Promenade MRT",
                 font: "Mobitec-7:5:2"
             },
             scrolls: [
                 {
-                    renderType: "destScroll",
+                    renderType: "destScroll4",
                     serviceNumber: "666",
-                    top: "Temasek",
-                    topFont: "Mobitec-7:5:1",
-                    bottom: "Boulevard",
-                    bottomFont: "Mobitec-7:5:1",
+                    top: "Promenade",
+                    topFont: "Mobitec-6:5",
+                    bottom: "MRT",
+                    bottomFont: "Mobitec-6:5",
                     image: "CityDirect",
                 },
 
